@@ -1,0 +1,72 @@
+{
+  "generatedAt": "2026-06-11T17:08:19.431Z",
+  "runId": "run-a3f40c84",
+  "agentStatus": "completed",
+  "prompt": "Generate a playable cyber-ruin Web3 game world with an entrance plaza, fractured data bridge, shard vault, locked energy gate, patrol enemy, NFT shard collection, final registry altar, exportable scene package, and on-chain world proof.",
+  "contractAddress": "0x5FbDB2315678afecb367f032d93F642f64180aa3",
+  "deployer": "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266",
+  "worldId": "1",
+  "sceneHash": "0xaf2b4da8551d2ddc8614aac13cb2ab33f138a0a873cd8e95b0d9998fe5d345a3",
+  "metadataURI": "ipfs://demo/neon-shatter-nexus.json",
+  "transactionHash": "0x9fcd5532f9be3324736f5c0f1db0977bb139a9fb5e25beeda8687478aa5cf83a",
+  "onChainWorld": {
+    "creator": "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266",
+    "sceneHash": "0xaf2b4da8551d2ddc8614aac13cb2ab33f138a0a873cd8e95b0d9998fe5d345a3",
+    "metadataURI": "ipfs://demo/neon-shatter-nexus.json",
+    "createdAt": "1781197701"
+  },
+  "traceEventTypes": [
+    "plan",
+    "tool_call",
+    "tool_call",
+    "validation",
+    "tool_call",
+    "deploy",
+    "delivery"
+  ],
+  "validation": {
+    "passed": true,
+    "checks": [
+      {
+        "name": "schema",
+        "passed": true,
+        "message": "World package matches the fixed GLM WorldForge schema."
+      },
+      {
+        "name": "minimum-zones",
+        "passed": true,
+        "message": "5 functional zones generated."
+      },
+      {
+        "name": "chain-artifact",
+        "passed": true,
+        "message": "At least one World NFT chain artifact is present."
+      },
+      {
+        "name": "critical-path",
+        "passed": true,
+        "message": "Critical path connects zone-entry -> zone-bridge -> zone-vault -> zone-gate -> zone-altar."
+      },
+      {
+        "name": "spawn-goal-placement",
+        "passed": true,
+        "message": "Spawn and goal are placed near the opening and final zones."
+      },
+      {
+        "name": "gate-requirements",
+        "passed": true,
+        "message": "All gates reference reachable collectibles."
+      },
+      {
+        "name": "playable-world-loop",
+        "passed": true,
+        "message": "World includes player controls, objectives, required shards, and deployable playable/export targets."
+      },
+      {
+        "name": "patrol-hazard",
+        "passed": true,
+        "message": "At least one patrol enemy creates gameplay pressure."
+      }
+    ]
+  }
+}

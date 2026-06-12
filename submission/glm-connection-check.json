@@ -1,0 +1,10 @@
+{
+  "ok": true,
+  "httpStatus": 200,
+  "provider": "volcengine-ark",
+  "model": "glm-5.1",
+  "baseUrl": "https://ark.cn-beijing.volces.com/api/coding/v3",
+  "keyFingerprint": "ark-...c58f",
+  "checkedAt": "2026-06-11T15:36:27.252Z",
+  "responsePreview": "{\"choices\":[{\"finish_reason\":\"stop\",\"index\":0,\"logprobs\":null,\"message\":{\"content\":\"{\\\"ok\\\":true,\\\"project\\\":\\\"GLM WorldForge\\\"}\",\"reasoning_content\":\"1.  **Analyze the Request:**\\n    *   Input: \\\"Return {\\\"ok\\\":true,\\\"project\\\":\\\"GLM WorldForge\\\"}.\\\"\\n    *   Constraints: \\\"Return JSON only. Do not use markdown.\\\"\\n\\n2.  **Determine the Output:**\\n    *   The user explicitly requested a specific JSON object: `{\\\"ok\\\":true,\\\"project\\\":\\\"GLM WorldForge\\\"}`\\n    *   Constraint check: No markdown "
+}
